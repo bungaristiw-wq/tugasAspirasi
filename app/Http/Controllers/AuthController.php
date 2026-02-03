@@ -30,7 +30,7 @@ class AuthController extends Controller
             if (Auth::user()->role == 'admin') {
                 return redirect()->route('admin.dashboard');
             } else {
-                return redirect()->route('siswa.form');
+                return redirect()->route('siswa.histori');
             }
         }
 

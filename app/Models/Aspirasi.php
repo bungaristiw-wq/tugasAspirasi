@@ -12,6 +12,7 @@ class Aspirasi extends Model
     // field yang boleh diisi
     protected $fillable = [
         'user_id',
+        'kategori',
         'isi',
         'foto',
         'status',
